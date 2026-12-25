@@ -1,6 +1,6 @@
 import socket
 
-target = "127.0.0.1"
+target = "100.90.144.1"
 
 print(f"Scanning target: {target}")
 
